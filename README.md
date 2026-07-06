@@ -42,12 +42,20 @@ Smart-Expense-Tracker/
 
 ## Installation
 
-1. Clone the repository.
+## Usage
 
-2. Install the required library:
+1. Clone the repository or download it as a ZIP file.
+2. Open the project folder.
+3. Install the required dependency:
 
 ```bash
 pip install -r requirements.txt
+```
+
+4. Run the application:
+
+```bash
+python main.py
 ```
 
 3. Run the application:
